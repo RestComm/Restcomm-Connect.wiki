@@ -11,22 +11,22 @@ Multiple types of contributions are possible :
 
 Here is specific types of contributions that requires a little more details if you want to get involved
 
-  * Fixing Bugs : See [Contribute#How_to_check_out,_change,_review,_and_commit_code Contribution Process below]. You can discuss your Issue first on [https://mail.google.com/mail/?view=cm&fs=1&tf=1&to=mobicents-public@googlegroups.com the mailing list of Mobicents public google group]
-  * Reporting Bugs : To report a bug, if possible, provide a small example that illustrates the bug. You can pattern the test case usually along the lines of https://sipservlets.googlecode.com/git/sip-servlets-test-suite/testsuite/src/test/java/org/mobicents/servlet/sip/testsuite/simple/ShootmeSipServletTest.java. Having a test case handy speeds up the bug fix. Your test case will be included in the project as a test case. open an Issue as defined in the section below so other users can know about the issue and its status. Please attach your test case or bug description with debug log files there.
-  * Contributing Extensions and enhancements (i.e. support for extension RFCs and drafts that are not covered by Mobicents) or Contributing code snippets and examples or Contributing test cases to be included with the distribution: See [Contribute#How_to_check_out,_change,_review,_and_commit_code Contribution Process below]. Also open a thread on [https://mail.google.com/mail/?view=cm&fs=1&tf=1&to=mobicents-public@googlegroups.com the mailing list of Mobicents public google group] to discuss it with the community and Mobicents Core Team Members.
+  * Fixing Bugs : See [[https://help.github.com/articles/closing-issues-via-commit-messages|https://help.github.com/articles/closing-issues-via-commit-messages]]
+  * Reporting Bugs : To report a bug, if possible, provide a small example that illustrates the bug. You can pattern the test case usually along the lines of ones found in the [[testsuite|https://github.com/Mobicents/RestComm/tree/master/restcomm/restcomm.testsuite]]. Having a test case handy speeds up the bug fix. Your test case will be included in the project as a test case. open an Issue as defined in the section below so other users can know about the issue and its status. Please attach your test case or bug description with debug log files there.
+  * Contributing Extensions and enhancements (i.e. support for extension RFCs and drafts that are not covered by RestComm) or Contributing code snippets and examples or Contributing test cases to be included with the distribution: See Contribution Process below in Section "How to check out, change, review, and commit code". Also open a thread on [[the mailing list of Mobicents public google group|http://groups.google.com/group/restcomm]] to discuss it with the community and Mobicents Core Team Members.
 
-Your contributions will be acknowledged individually in the code (as a comment) and in the [http://www.mobicents.org/acknowledgements.html Acknowledgement page].
+Your contributions will be acknowledged individually in the code (as a comment) and in the [[Acknowledgement page|http://www.telestax.com/opensource/#Contribute]].
 
 
 = Opening an Issue =
 
-[http://code.google.com/p/sipservlets/issues/entry Open An Issue Here]
+[[Open An Issue Here|https://github.com/Mobicents/RestComm/issues/new]]
 
 = Becoming a Contributor =
 
 In order to become a contributor with write access to the code, you will need to have demonstrated an understanding of the codebase and testsuite by participating in the design discussions and submitting patches for bugs/enchancements before we will grant developer access.
 
-Contributing to Mobicents requires you to accept [http://telestax.com/opensource/ the TeleStax Contributor Agreement] (bottom of the page).
+Contributing to Mobicents requires you to accept [[the TeleStax Contributor Agreement|http://telestax.com/opensource/]] (bottom of the page).
 
 Next, Start Contributing by following the [Contribute#How_to_check_out,_change,_review,_and_commit_code Contribution Process below]
 
