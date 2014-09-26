@@ -39,7 +39,7 @@ Mobicents projects use Git, a distributed version control system. What this mean
 
 This document describes the workflow for checking out code, making clones, reviewing patches, and committing code.
 
-== Checking out Mobicents SIP Servlets (Linux) ==
+== Checking out Mobicents RestComm (Linux) ==
 For non-committers, checking out code is simple.
 
 === Install Git ===
@@ -58,10 +58,10 @@ git config --global core.autocrlf input
 
 === Checkout the code ===
 
-Follow the [http://code.google.com/p/sipservlets/source/checkout checkout instructions] to check out the code  :
+To check out the code  :
 
 {{{
-git clone https://code.google.com/p/sipservlets
+git clone git@github.com:Mobicents/RestComm.git
 }}}
 
 === Committing code ===
@@ -86,8 +86,6 @@ The following License Header has to be placed on top of each source code file co
  * You should have received a copy of the GNU Affero General Public License
  * along with this program.  If not, see <http://www.gnu.org/licenses/>
  *
- * This file incorporates work covered by the following copyright contributed under the GNU LGPL : Copyright 2007-2011 Red Hat.
- */
  */
 }}}
 
