@@ -13,7 +13,7 @@ Here is specific types of contributions that requires a little more details if y
 
   * Fixing Bugs : See [[https://help.github.com/articles/closing-issues-via-commit-messages|https://help.github.com/articles/closing-issues-via-commit-messages]]
   * Reporting Bugs : To report a bug, if possible, provide a small example that illustrates the bug. You can pattern the test case usually along the lines of ones found in the [[testsuite|https://github.com/Mobicents/RestComm/tree/master/restcomm/restcomm.testsuite]]. Having a test case handy speeds up the bug fix. Your test case will be included in the project as a test case. open an Issue as defined in the section below so other users can know about the issue and its status. Please attach your test case or bug description with debug log files there.
-  * Contributing Extensions and enhancements (i.e. support for extension RFCs and drafts that are not covered by RestComm) or Contributing code snippets and examples or Contributing test cases to be included with the distribution: See Contribution Process below in Section "How to check out, change, review, and commit code". Also open a thread on [[the mailing list of Mobicents public google group|http://groups.google.com/group/restcomm]] to discuss it with the community and Mobicents Core Team Members.
+  * Contributing Extensions and enhancements (i.e. support for extension RFCs and drafts that are not covered by RestComm) or Contributing code snippets and examples or Contributing test cases to be included with the distribution: See Contribution Process below in Section "How to check out, change, review, and commit code". Also open a thread on [[the mailing list of Mobicents RestComm google group|http://groups.google.com/group/restcomm]] to discuss it with the community and Mobicents Core Team Members.
 
 Your contributions will be acknowledged individually in the code (as a comment) and in the [[Acknowledgement page|http://www.telestax.com/opensource/#Contribute]].
 
@@ -27,8 +27,6 @@ Your contributions will be acknowledged individually in the code (as a comment) 
 In order to become a contributor with write access to the code, you will need to have demonstrated an understanding of the codebase and testsuite by participating in the design discussions and submitting patches for bugs/enchancements before we will grant developer access.
 
 Contributing to Mobicents requires you to accept [[the TeleStax Contributor Agreement|http://telestax.com/opensource/]] (bottom of the page).
-
-Next, Start Contributing by following the [Contribute#How_to_check_out,_change,_review,_and_commit_code Contribution Process below]
 
 = How to check out, change, review, and commit code =
 == Introduction ==
@@ -91,17 +89,14 @@ The following License Header has to be placed on top of each source code file co
 
 The model we've chosen for developing Mobicents is the following:
 
-Each contributor creates a Google Code Project Hosting clone of the Mobicents project (you want to contribute to) repository. 
+Each contributor creates their own fork of the Mobicents project (you want to contribute to) repository. 
 
-This clone is hosted on Google servers, and can be created by clicking *Create a clone* button from  http://code.google.com/p/sipservlets/source/checkout or http://code.google.com/p/sipservlets/source/clones
+This clone is hosted on Github servers, and can be created by clicking *Fork* button from [[https://github.com/Mobicents/RestComm|https://github.com/Mobicents/RestComm]]
 
-Pick up a name for your repository, by example http://code.google.com/r/jeanderuelle-test-fork
+The contributor then makes a local clone of their GitHub fork, which is stored on their local machine.
+Instructions for checking it out is [[https://github.com/<contributor_github_aacount>/RestComm|https://github.com/<contributor_github_account>/RestComm]]
 
-The contributor then makes a local clone of their Google Code Project Hosting clone, which is stored on their local machine.
-Instructions for checking it out is http://code.google.com/r/jeanderuelle-test-fork/source/checkout
-
-The contributor creates a new Issue explaining their contribution at
-http://code.google.com/p/sipservlets/issues/entry?template=Review%20request
+The contributor creates a new Issue explaining their contribution at [[https://github.com/Mobicents/RestComm/issues/new|https://github.com/Mobicents/RestComm/issues/new]]
 
 The contributor then creates a new branch into their local clone
 
@@ -115,7 +110,7 @@ Do the changes into their branch for their local branch for the contribution and
 git commit -a -m "commit message"
 }}}
 
-_*IMPORTANT*:Please use the Google Code integration to use the commit message to tie the commits to the Issue you're working on. More information on that can be found at http://code.google.com/p/support/wiki/IssueTracker#Integration_with_version_control _
+_*IMPORTANT*:Please use the Github integration to use the commit message to tie the commits to the Issue you're working on. More information on that can be found at [[https://help.github.com/articles/closing-issues-via-commit-messages|https://help.github.com/articles/closing-issues-via-commit-messages]]_
 
 _*IMPORTANT*: When your change is pulled into the main Mobicents source, the change description that you entered here will show up as changes in the main Mobicents source, so please use a meaningful description - fixing bug, making changes, etc. are not ok, please instead use something like fixing transform bug caused by NPE, etc. so that it makes sense in the context of Mobicents as a whole, not just your clone._
 
@@ -133,7 +128,7 @@ git rm <file or directory>
 
 == Pushing changes to your online clone ==
 
-When a change is ready to be integrated back into the repository, that change is pushed from the developer's local clone to their Google Code Project Hosting clone.
+When a change is ready to be integrated back into the repository, that change is pushed from the developer's local clone to their Github Fork clone.
 
 {{{ 
 git push origin feature-branch
@@ -148,7 +143,7 @@ If the main repository has evolved since your last push to your clone repository
 You need to add a remote via which you will identify the upstream repository:
 
 {{{
-git remote add upstream https://code.google.com/p/sipservlets
+git remote add upstream git@github.com:Mobicents/RestComm.git
 }}}
 
 Now whenever you want to merge upstream changes into your clone, do the following:
@@ -173,7 +168,7 @@ git push origin feature-branch
 }}}
 
 Browse to Source -> Changes from the project page for your clone and navigate to the page with details on the branch to be reviewed.
-By example, http://code.google.com/r/jeanderuelle-test-fork/source/list?name=feature-branch 
+By example, [[https://github.com/<contributor_github_account>/RestComm/tree/development|https://github.com/<contributor_github_account>/RestComm/tree/development]]
 
 You will need to paste the URL for this page into the issue you created earlier.
 Describe the code to be reviewed, its purpose, and paste in the URL for the relevant changeset(s) or branch(es).
@@ -184,7 +179,7 @@ Once the change is approved, a committer of Mobicents will merge it back into th
 
 {{{
 git checkout -b feature-branch
-git pull https://code.google.com/r/jeanderuelle-test-fork/ feature-branch
+git pull https://github.com/<contributor_github_account>/RestComm/ feature-branch
 git checkout master
 git merge feature-branch
 }}}
