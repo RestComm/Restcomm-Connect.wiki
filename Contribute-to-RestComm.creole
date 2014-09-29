@@ -110,9 +110,9 @@ Do the changes into their branch for their local branch for the contribution and
 git commit -a -m "commit message"
 }}}
 
-_*IMPORTANT*:Please use the Github integration to use the commit message to tie the commits to the Issue you're working on. More information on that can be found at [[https://help.github.com/articles/closing-issues-via-commit-messages|https://help.github.com/articles/closing-issues-via-commit-messages]]_
+**//IMPORTANT//:Please use the Github integration to use the commit message to tie the commits to the Issue you're working on. More information on that can be found at [[https://help.github.com/articles/closing-issues-via-commit-messages|https://help.github.com/articles/closing-issues-via-commit-messages]]**
 
-_*IMPORTANT*: When your change is pulled into the main Mobicents source, the change description that you entered here will show up as changes in the main Mobicents source, so please use a meaningful description - fixing bug, making changes, etc. are not ok, please instead use something like fixing transform bug caused by NPE, etc. so that it makes sense in the context of Mobicents as a whole, not just your clone._
+**//IMPORTANT//: When your change is pulled into the main Mobicents source, the change description that you entered here will show up as changes in the main Mobicents source, so please use a meaningful description - fixing bug, making changes, etc. are not ok, please instead use something like fixing transform bug caused by NPE, etc. so that it makes sense in the context of Mobicents as a whole, not just your clone.**
 
 If you have any new files, make sure to use the following command before committing
 
