@@ -62,6 +62,11 @@ To check out the code  :
 git clone git@github.com:Mobicents/RestComm.git
 }}}
 
+
+=== Building RestComm From Source ===
+To Build RestComm from Source, follow those instructions : [[http://docs.telestax.com/restcomm-mobicents-building-from-source/|http://docs.telestax.com/restcomm-mobicents-building-from-source/]]
+
+
 === Committing code ===
 
 The following License Header has to be placed on top of each source code file contributed 
