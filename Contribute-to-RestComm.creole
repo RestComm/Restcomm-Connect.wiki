@@ -1,4 +1,4 @@
-= Contribute to Mobicents =
+= Contribute to RestComm =
 
 Multiple types of contributions are possible :
 
@@ -12,32 +12,32 @@ Multiple types of contributions are possible :
 Here is specific types of contributions that requires a little more details if you want to get involved
 
   * Fixing Bugs : See [[https://help.github.com/articles/closing-issues-via-commit-messages|https://help.github.com/articles/closing-issues-via-commit-messages]]
-  * Reporting Bugs : To report a bug, if possible, provide a small example that illustrates the bug. You can pattern the test case usually along the lines of ones found in the [[testsuite|https://github.com/Mobicents/RestComm/tree/master/restcomm/restcomm.testsuite]]. Having a test case handy speeds up the bug fix. Your test case will be included in the project as a test case. open an Issue as defined in the section below so other users can know about the issue and its status. Please attach your test case or bug description with debug log files there.
-  * Contributing Extensions and enhancements (i.e. support for extension RFCs and drafts that are not covered by RestComm) or Contributing code snippets and examples or Contributing test cases to be included with the distribution: See Contribution Process below in Section "How to check out, change, review, and commit code". Also open a thread on [[the mailing list of Mobicents RestComm google group|http://groups.google.com/group/restcomm]] to discuss it with the community and Mobicents Core Team Members.
+  * Reporting Bugs : To report a bug, if possible, provide a small example that illustrates the bug. You can pattern the test case usually along the lines of ones found in the [[testsuite|https://github.com/RestComm/RestComm-Core/tree/master/restcomm/restcomm.testsuite]]. Having a test case handy speeds up the bug fix. Your test case will be included in the project as a test case. open an Issue as defined in the section below so other users can know about the issue and its status. Please attach your test case or bug description with debug log files there.
+  * Contributing Extensions and enhancements (i.e. support for extension RFCs and drafts that are not covered by RestComm) or Contributing code snippets and examples or Contributing test cases to be included with the distribution: See Contribution Process below in Section "How to check out, change, review, and commit code". Also open a thread on [[the mailing list of RestComm google group|http://groups.google.com/group/restcomm]] to discuss it with the community and RestComm Core Team Members.
 
 Your contributions will be acknowledged individually in the code (as a comment) and in the [[Acknowledgement page|http://www.telestax.com/opensource/#Contribute]].
 
 
 = Opening an Issue =
 
-[[Open An Issue Here|https://github.com/Mobicents/RestComm/issues/new]]
+[[Open An Issue Here|https://github.com/RestComm/RestComm-Core/issues/new]]
 
 = Becoming a Contributor =
 
 In order to become a contributor with write access to the code, you will need to have demonstrated an understanding of the codebase and testsuite by participating in the design discussions and submitting patches for bugs/enchancements before we will grant developer access.
 
-Contributing to Mobicents requires you to accept [[the TeleStax Contributor Agreement|http://telestax.com/opensource/]] (bottom of the page).
+Contributing to RestComm requires you to accept [[the TeleStax Contributor Agreement|http://telestax.com/opensource/]] (bottom of the page).
 
 = How to check out, change, review, and commit code =
 == Introduction ==
 
-Mobicents projects use Git, a distributed version control system. What this means is that, even though this page hosts a central repository, there can be many clone repositories with changes of their own, and then some of those can be merged back into the main repository.
+RestComm projects use Git, a distributed version control system. What this means is that, even though this page hosts a central repository, there can be many clone repositories with changes of their own, and then some of those can be merged back into the main repository.
 
-*The great part is that you can start contributing and create our own clone without having write access to the Mobicents repository*
+*The great part is that you can start contributing and create our own clone without having write access to the RestComm repository*
 
 This document describes the workflow for checking out code, making clones, reviewing patches, and committing code.
 
-== Checking out Mobicents RestComm (Linux) ==
+== Checking out RestComm Core (Linux) ==
 For non-committers, checking out code is simple.
 
 === Install Git ===
@@ -59,7 +59,7 @@ git config --global core.autocrlf input
 To check out the code  :
 
 {{{
-git clone git@github.com:Mobicents/RestComm.git
+git clone git@github.com:RestComm/RestComm-Core.git
 }}}
 
 
@@ -92,16 +92,16 @@ The following License Header has to be placed on top of each source code file co
  */
 }}}
 
-The model we've chosen for developing Mobicents is the following:
+The model we've chosen for developing RestComm is the following:
 
-Each contributor creates their own fork of the Mobicents project (you want to contribute to) repository. 
+Each contributor creates their own fork of the RestComm project (you want to contribute to) repository. 
 
-This clone is hosted on Github servers, and can be created by clicking *Fork* button from [[https://github.com/Mobicents/RestComm|https://github.com/Mobicents/RestComm]]
+This clone is hosted on Github servers, and can be created by clicking *Fork* button from [[https://github.com/RestComm/RestComm-Core|https://github.com/RestComm/RestComm-Core]]
 
 The contributor then makes a local clone of their GitHub fork, which is stored on their local machine.
 Instructions for checking it out is [[https://github.com/<contributor_github_aacount>/RestComm|https://github.com/<contributor_github_account>/RestComm]]
 
-The contributor creates a new Issue explaining their contribution at [[https://github.com/Mobicents/RestComm/issues/new|https://github.com/Mobicents/RestComm/issues/new]]
+The contributor creates a new Issue explaining their contribution at [[https://github.com/RestComm/RestComm-Core/issues/new|https://github.com/RestComm/RestComm-Core/issues/new]]
 
 The contributor then creates a new branch into their local clone
 
@@ -117,7 +117,7 @@ git commit -a -m "commit message"
 
 **//IMPORTANT//:Please use the Github integration to use the commit message to tie the commits to the Issue you're working on. More information on that can be found at [[https://help.github.com/articles/closing-issues-via-commit-messages|https://help.github.com/articles/closing-issues-via-commit-messages]]**
 
-**//IMPORTANT//: When your change is pulled into the main Mobicents source, the change description that you entered here will show up as changes in the main Mobicents source, so please use a meaningful description - fixing bug, making changes, etc. are not ok, please instead use something like fixing transform bug caused by NPE, etc. so that it makes sense in the context of Mobicents as a whole, not just your clone.**
+**//IMPORTANT//: When your change is pulled into the main RestComm source, the change description that you entered here will show up as changes in the main RestComm source, so please use a meaningful description - fixing bug, making changes, etc. are not ok, please instead use something like fixing transform bug caused by NPE, etc. so that it makes sense in the context of RestComm as a whole, not just your clone.**
 
 If you have any new files, make sure to use the following command before committing
 
@@ -148,7 +148,7 @@ If the main repository has evolved since your last push to your clone repository
 You need to add a remote via which you will identify the upstream repository:
 
 {{{
-git remote add upstream git@github.com:Mobicents/RestComm.git
+git remote add upstream git@github.com:RestComm/RestComm-Core.git
 }}}
 
 Now whenever you want to merge upstream changes into your clone, do the following:
@@ -180,7 +180,7 @@ Describe the code to be reviewed, its purpose, and paste in the URL for the rele
 
 The code will be reviewed on the contributor's clone - if any further changes are suggested, a couple of iterations might be needed so the contributor will need to modify the code again, commit, push and comment on the issue.
 
-Once the change is approved, a committer of Mobicents will merge it back into the main repository with the following commands.
+Once the change is approved, a committer of RestComm will merge it back into the main repository with the following commands.
 
 {{{
 git checkout -b feature-branch
@@ -193,15 +193,15 @@ Even though this may sound complicated, this process makes code reviews easier a
 
 ==== Code formatting ====
 
-In order to avoid merge conflicts, be it with new features or bug fixes, Mobicents takes advantage of maven code formatting plugin. 
+In order to avoid merge conflicts, be it with new features or bug fixes, RestComm takes advantage of maven code formatting plugin. 
 By default, all of our projects trigger this plugin during build. 
 It provides information on code style and violations of certain rules.
 Example failure may look as follows:
 {{{
 [INFO] Starting audit...
-/home/baranowb/mobicents/git/test/src/main/java/Test.java:46: Line has trailing spaces.
-/home/baranowb/mobicents/git/test/src/main/java/Test.java:47:1: '{' should be on the previous line.
-/home/baranowb/mobicents/git/test/src/main/java/Test.java:50: Line has trailing spaces.
+/home/baranowb/RestComm/git/test/src/main/java/Test.java:46: Line has trailing spaces.
+/home/baranowb/RestComm/git/test/src/main/java/Test.java:47:1: '{' should be on the previous line.
+/home/baranowb/RestComm/git/test/src/main/java/Test.java:50: Line has trailing spaces.
 Audit done.
 }}}
 
@@ -210,7 +210,7 @@ Contributor responsibility is to provide us with code, which obeys formatting ru
 ===== IDE formatting support =====
 
 IDEs have native support for formatting. To take advantage of it, you need to import configuration files.
-Mobicents has projects wide configuration for IDEs. It can be found here:
+RestComm has projects wide configuration for IDEs. It can be found here:
 https://code.google.com/p/commscale/source/browse/?repo=checkstyle#git%2Fsrc%2Fmain%2Fresources%2Fide-configs or in any tagged relase of this artifact.
 
 ===== Eclipse ======
