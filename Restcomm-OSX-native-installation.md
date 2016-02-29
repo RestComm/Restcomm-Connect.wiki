@@ -27,3 +27,17 @@ $ java -version
 ```
 $ export JAVA_HOME=/Library/Java/JavaVirtualMachines/jdk1.7.0_79.jdk/Contents/Home
 ```
+
+- If you want to run it on localhost (for example to avoid the restriction of chrome that needs https for webrtc), just use this configuration in restcomm.conf
+
+```
+# Network configuration
+NET_INTERFACE='en4'
+PRIVATE_IP='127.0.0.1'
+SUBNET_MASK='255.0.0.0'
+NETWORK='127.0.0.0'
+BROADCAST_ADDRESS='127.0.0.255'
+# PUBLIC IP ADDRESS
+STATIC_ADDRESS='127.0.0.1'
+```
+
