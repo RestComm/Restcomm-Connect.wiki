@@ -15,3 +15,8 @@ You can add the downloading and installation script of the RestComm/Mobicents se
 5. PortForwarding:
 you can install shorewall and use this opennebula addons: https://github.com/feldsam/one-shorewall-dnsmasq-rules-generator to easily do PortForwarding from the host machine to the VMs (RestComm Server)
 ![PortForwarding](http://s19.postimg.org/mqkpm65g3/Port_Forwarding.png)
+
+
+_**RestComm is lead by TeleStax, Inc. and developed collaboratively by a community of individual and enterprise contributors.**_
+_**RestComm is licensed under dual license policy. The default license is the Free Open Source GNU Affero GPL v3.0. Alternatively a commercial license can be obtained from Telestax (contact form)**_
+
