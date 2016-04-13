@@ -96,16 +96,16 @@ The list of results from the binary load tests is the following:
   </tbody>
 </table>
 
-The best result I could obtain was 260 concurrent calls with a call rate of 30 calls per second. Although I've got 46 failures, these happened because RestComm was unable to send a BYE back to SIPp, which means that in practice the call was established successfully but only failed to hang up in elegant manner.
+The best result I could obtain was **260 concurrent calls** with a call rate of **30 calls per second**. Although I've got **46 failures**, these happened because RestComm was unable to send a BYE back to SIPp, which means that in practice the call was established successfully but only failed to hang up in elegant manner.
 Loads higher than this would start to generate MGCP timeouts from the Media Server, which would lead to a CPU leak that would soon enough degenerate the quality of the tests and ultimately leave the Media Server unresponsive.
 
-Finally, I performed the same round of tests for the RestComm-Docker image, using similar configuration as described above. One detail worth mentioning is that Docker was operating in host mode (--net=host) instead of default bridge mode, because of well known performance issues (https://github.com/docker/docker/issues/7857).
-The highest load I could test that would result in a clean run was 60 concurrent calls with a call rate of 15 calls per second. Quite a performance hit.
+Finally, I performed the same round of tests for the RestComm-Docker image, using similar configuration as described above. One detail worth mentioning is that Docker was operating in host mode (--net=host) instead of default bridge mode, because of [well known performance issues](https://github.com/docker/docker/issues/7857).
+The highest load I could test that would result in a clean run was **60 concurrent calls** with a call rate of **15 calls per second**. Quite a performance hit.
 
 ## Conclusions
 
 My conclusion so far is that Docker is imposing a performance penalty on RestComm-Docker image. It might help to investigate well-known issues and bottlenecks inherent of Docker and what workarounds are currently adopted by community.
 For example, setting Docker container to run in host mode help to obtain better performance and reduces memory consumption compared to bridged mode.
-Also, it may be worth to investigate Docker performance using OverlayFS filesystem as described in https://docs.docker.com/engine/userguide/storagedriver/overlayfs-driver/#overlayfs-and-docker-performance
+Also, it may be worth to investigate Docker performance using OverlayFS filesystem as described in [here]( https://docs.docker.com/engine/userguide/storagedriver/overlayfs-driver/#overlayfs-and-docker-performance)
 
-On the other side, improving the responsiveness of the Media Server’s MGCP stack will help reducing the number of timeouts which will surely help prevent the CPU leak. That would surely translate in better test results and even allow to increase the call rates. Media Server issues to keep an eye on: #109, #58, #60, #92.
+On the other side, improving the responsiveness of the Media Server’s MGCP stack will help reducing the number of timeouts which will surely help prevent the CPU leak. That would surely translate in better test results and even allow to increase the call rates. Media Server issues to keep an eye on: [#109](https://github.com/RestComm/mediaserver/issues/109), [#58](https://github.com/RestComm/mediaserver/issues/58), [#60](https://github.com/RestComm/mediaserver/issues/60), [#92](https://github.com/RestComm/mediaserver/issues/92).
