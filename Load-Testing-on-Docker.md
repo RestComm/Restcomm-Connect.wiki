@@ -5,20 +5,23 @@ For this effect, I developed a RestComm application that performs a Gather and t
 
 I setup an EC2 m3.2xlarge instance with specifications as shown below. This instance type is preferred mainly because of the increased number of cores. They greatly contribute to better RestComm performance, since the Media Server allocates a number of threads proportional to the number of available cores.
 
+
 Model      | vCPU | Mem (GiB) | SSD Storage (GB)|
 -----------|------|-----------|-----------------|
 m3.medium  | 1    | 3.75      | 1 x 4           | 
 m3.large   | 2    | 7.5       | 1 x 32          |
 m3.xlarge  | 4    | 15        | 2 x 40          |
-m3.2xlarge | 8    | 30        | 2 x 80          |
+**m3.2xlarge** | **8**    | **30**        | **2 x 80**          |
+
 
 Before running the tests, I configured RestComm as follows:
+
 - Set logging threshold to ERROR (both JBoss and AKKA)
 - Configure Media Server's resources pool ($MS_HOME/deploy/server-beans.xml) to accommodate load peaks by increasing the initial size of resources pools (endpoints, players, connections, etc).
 - Increase MGCP timeout on restcomm.xml to 1000ms (from 500).
 - Configure JVM for both RestComm and Media Server as
 
-JAVA_OPTS="-Xms8g -Xmx8g -Xmn512m -XX:+CMSIncrementalPacing -XX:CMSIncrementalDutyCycle=100 -XX:CMSIncrementalDutyCycleMin=100 -XX:+UseConcMarkSweepGC -XX:+CMSIncrementalMode -XX:MaxPermSize=512m"
+`JAVA_OPTS="-Xms8g -Xmx8g -Xmn512m -XX:+CMSIncrementalPacing -XX:CMSIncrementalDutyCycle=100 -XX:CMSIncrementalDutyCycleMin=100 -XX:+UseConcMarkSweepGC -XX:+CMSIncrementalMode -XX:MaxPermSize=512m"`
 
 
 The list of results from the binary load tests is the following:
