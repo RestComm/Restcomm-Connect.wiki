@@ -135,7 +135,7 @@ git rm <file or directory>
 
 When a change is ready to be integrated back into the repository, that change is pushed from the developer's local clone to their Github Fork clone.
 
-{{{ 
+{{{
 git push origin feature-branch
 }}}
 
