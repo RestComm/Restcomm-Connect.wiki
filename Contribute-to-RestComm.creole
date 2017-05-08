@@ -211,7 +211,8 @@ Contributor responsibility is to provide us with code, which obeys formatting ru
 
 IDEs have native support for formatting. To take advantage of it, you need to import configuration files.
 RestComm has projects wide configuration for IDEs. It can be found here:
-https://code.google.com/p/commscale/source/browse/?repo=checkstyle#git%2Fsrc%2Fmain%2Fresources%2Fide-configs or in any tagged relase of this artifact.
+http://grepcode.com/snapshot/repo1.maven.org/maven2/org.mobicents/checkstyle/1.0.0.FINAL/
+or in any tagged relase of this artifact.
 
 ===== Eclipse ======
 To import formatter rules into eclipse perform following: 
