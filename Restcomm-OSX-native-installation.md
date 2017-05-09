@@ -1,9 +1,15 @@
-* Install _ipcalc_ (I'm using _brew_, but feel free to use any method)
+* Install _ipcalc_ and _tmux_ (I'm using _brew_, but feel free to use any method)
 ```
 $ brew install ipcalc
+$ brew install tmux
 ```
 
-* Setup your networking at `RESTCOMM/bin/restcomm/restcomm.conf`. For me it is:
+* Navigate to bin directory
+```
+cd RESTCOMM/bin/restcomm
+```
+
+* Setup your networking at `restcomm.conf`. For me it is:
 ```
 # Network configuration
 NET_INTERFACE='en4'
@@ -28,16 +34,19 @@ $ java -version
 $ export JAVA_HOME=/Library/Java/JavaVirtualMachines/jdk1.7.0_79.jdk/Contents/Home
 ```
 
-* Enable https/wss by editing 
+* Enable encrypted communications with self-signed certificate (notice this is just for testing purposes, NOT be used in production) by editing `advanced.conf` like so:
 
 ```
-# Network configuration
-NET_INTERFACE='en4'
-PRIVATE_IP='127.0.0.1'
-SUBNET_MASK='255.0.0.0'
-NETWORK='127.0.0.0'
-BROADCAST_ADDRESS='127.0.0.255'
-# PUBLIC IP ADDRESS
-STATIC_ADDRESS='127.0.0.1'
+#! /bin/bash
+
+...
+SECURESSL=SELF
+...
 ```
 
+* Install gsed (i.e. `$ brew install gnu-sed`) and execute `RESTCOMM/bin/restcomm/gsed_macos.sh` that will replace all occurrences of sed with gsed so that scripts work properly on OSX.
+
+* Start Restcomm Connect as usual:
+```
+./start-restcomm.sh
+```
