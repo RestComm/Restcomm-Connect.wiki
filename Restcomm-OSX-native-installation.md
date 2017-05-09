@@ -44,7 +44,7 @@ SECURESSL=SELF
 ...
 ```
 
-* Install gsed (i.e. `$ brew install gnu-sed`) and execute `RESTCOMM/bin/restcomm/gsed_macos.sh` that will replace all occurrences of sed with gsed so that scripts work properly on OSX.
+* Install gsed (i.e. `$ brew install gnu-sed`) and execute `gsed_macos.sh` that will replace all occurrences of sed with gsed so that scripts work properly on OSX.
 
 * Start Restcomm Connect as usual:
 ```
