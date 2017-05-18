@@ -1,7 +1,6 @@
-* Install _ipcalc_ and _tmux_ (I'm using _brew_, but feel free to use any method)
+* Install _ipcalc, _tmux_, _xmlstarlet_ and _gnu-sed_ (I'm using _brew_, but feel free to use any method)
 ```
-$ brew install ipcalc
-$ brew install tmux
+$ brew install ipcalc tmux xmlstarlet gnu-sed
 ```
 
 * Navigate to bin directory
@@ -44,7 +43,7 @@ SECURESSL=SELF
 ...
 ```
 
-* Install gsed (i.e. `$ brew install gnu-sed`) and execute `gsed_macos.sh` that will replace all occurrences of sed with gsed so that scripts work properly on OSX.
+* Execute `gsed_macos.sh` that will replace all occurrences of sed with gsed so that scripts work properly on OSX.
 
 * Start Restcomm Connect as usual:
 ```
