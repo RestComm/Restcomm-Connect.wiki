@@ -1,4 +1,4 @@
-* Install _ipcalc, _tmux_, _xmlstarlet_ and _gnu-sed_ (I'm using _brew_, but feel free to use any method)
+* Install _ipcalc_, _tmux_, _xmlstarlet_ and _gnu-sed_ (I'm using _brew_, but feel free to use any method)
 ```
 $ brew install ipcalc tmux xmlstarlet gnu-sed
 ```
