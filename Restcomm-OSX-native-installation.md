@@ -16,7 +16,11 @@ PRIVATE_IP='192.168.2.2'
 SUBNET_MASK='225.255.255.0'
 NETWORK='192.168.2.0'
 BROADCAST_ADDRESS='192.168.2.255'
+#hostname of the server to be used at restcomm.xml. If not set the STATIC_ADDRESS will be used.
+RESTCOMM_HOSTNAME='antoniss-mbp'
 ```
+
+Important: Above I'm setting RESTCOMM_HOSTNAME and as a result if you use a self-signed certificate, then the hostname is used as certificate CommonName. The great this about this, especially when working on a host that updates its IP regularly via DHCP, is that even if the IP changes, there will not be a issue with trust of the server certificate, as the hostname remains the same. If on the other hand you don't set RESTCOMM_HOSTNAME, the IP address would be used as SubjectAlternativeName.IPAddress when generating the certificate, which would cause issues if IP changed after certificate generation. For me this issue manifested itself when Restcomm Connect tried to download RCML when receiving a call at Number associated with an RCML App, which failed with `SIP/2.0 500 Problem to setup the call`
 
 * Add VOICERSS key in restcomm.conf (to get text to speech functionality)
 ```
