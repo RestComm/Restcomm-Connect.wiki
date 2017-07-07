@@ -232,3 +232,32 @@ The checkstyle plugin is pre-configured in mobicents-parent artifact. To enable 
        <artifactId>maven-checkstyle-plugin</artifactId>
 </plugin>
 }}}
+
+= Code conventions and practices =
+
+This section covers basic code conventions and practices you should follow to pass review without problems.
+
+== Actors creation ==
+
+* If you want to create new actor class make sure it extends **RestcommUntypedActor** which is a common **UntypedActor** with overridden supervisor strategy.
+
+* The best way to define actors **Props** is to use factory method in companion object
+
+{{{
+public class MyActor extends RestcommUntypedActor {
+    
+    public static Props props(final Object params) {
+        return new Props(new UntypedActorFactory() {
+            @Override
+            public Actor create() throws Exception {
+                return new MyActor(params);
+            }
+        });
+    }
+    
+    private MyActor(Object params) {
+        ...
+    }
+    ...
+}
+}}}
